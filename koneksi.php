@@ -1,8 +1,8 @@
 <?php
 // Konfigurasi database. Sesuaikan nilai berikut saat deploy ke hosting.
-$host = 'localhost';
-$user = 'root';
-$password = '';
+$host = 'sql105.infinityfree.com';
+$user = 'if0_42370100';
+$password = 'mT96E1atSyp';
 $database = 'db_buku';
 
 $koneksi = mysqli_connect($host, $user, $password, $database);
